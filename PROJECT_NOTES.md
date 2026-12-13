@@ -1,0 +1,1 @@
+# Project notes\n\n- Built for Java 17 and Maven.\n- Uses MySQL and JDBC.\n- Start with the README setup steps.\n- This is a portfolio/learning simulation, not a real banking system.\n
